@@ -1,0 +1,2 @@
+# Chapter 5 — AGENTS.md, MCP, and the Tool Surface
+These are teaching templates, not a complete backend or data pipeline. Adapt AGENTS.md to your own repo or use the Chapter 2 project. The issue-tracker-mcp-server command is a placeholder; install a compatible server and configure read-only service credentials before trying it. The server must expose get_issue for the allowlist to be useful. Do not grant production credentials. Review active MCP capabilities and server-side permissions.

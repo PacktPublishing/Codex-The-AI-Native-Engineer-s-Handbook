@@ -1,0 +1,3 @@
+[mcp_servers.issue_tracker]
+command = "issue-tracker-mcp-server"
+enabled_tools = ["get_issue"]

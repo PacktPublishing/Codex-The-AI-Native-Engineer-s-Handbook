@@ -1,0 +1,6 @@
+[agents]
+max_threads = 3
+max_depth = 1
+[agents.reviewer]
+description = "Independent code reviewer."
+config_file = "reviewer.toml"

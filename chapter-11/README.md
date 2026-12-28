@@ -1,0 +1,2 @@
+# Chapter 11 — Taste, Simplicity, and Invisible Architecture
+Install pytest and run python -m pytest -q tests/test_architecture.py. The synthetic Babel directory demonstrates the AST test; it does not perform real translation or contain LunarTech code. The additional assertion prevents a vacuous pass when no language modules exist. This lightweight guard catches literal language codes, not all possible architectural violations. Use Chapter 2's rate-limiter project for the design comparison exercise.
