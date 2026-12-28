@@ -1,0 +1,11 @@
+## Rate limiting
+- Write clean code.
+- Use descriptive variable names.
+- Follow Python best practices.
+- Keep the implementation readable.
+- Use Redis for rate limiting.
+- Key counters on IP and username together.
+- Read rate limits from application config.
+- Never use in-memory counters.
+- Return HTTP 429 for blocked login attempts.
+- Keep the code well organized.

@@ -1,0 +1,10 @@
+from pydantic_settings import BaseSettings
+
+class Settings(BaseSettings):
+    REDIS_URL: str = "redis://localhost:6379/0"
+    LOGIN_RATE_LIMIT_MAX_ATTEMPTS: int = 5
+    LOGIN_RATE_LIMIT_WINDOW_SECONDS: int = 15 * 60
+    PASSWORD_RESET_RATE_LIMIT_MAX_ATTEMPTS: int = 5
+    PASSWORD_RESET_RATE_LIMIT_WINDOW_SECONDS: int = 900
+
+settings = Settings()
